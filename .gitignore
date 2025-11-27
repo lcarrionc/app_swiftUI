@@ -1,0 +1,32 @@
+# --- Xcode ---
+# Datos de compilación y archivos temporales
+build/
+DerivedData/
+
+# Archivos de usuario específicos (¡Muy importante ignorar esto!)
+*.mode1v3
+*.mode2v3
+*.pbuser
+*.perspectivev3
+xcuserdata/
+
+# Archivos de estado de la interfaz (causa conflictos constantes si no se ignora)
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+
+# --- Swift Package Manager ---
+.build/
+
+# --- macOS ---
+# Archivos basura del sistema operativo
+.DS_Store
+
+# --- Otros ---
+*.v0
+*.v1
+*.v2
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
